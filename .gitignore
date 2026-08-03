@@ -1,0 +1,16 @@
+# Project place file
+/Street Cleaner Evolution.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+wally.lock
+
+# Installed packages (managed by wally)
+Packages/
+ServerPackages/
+
+# OpenWork app state
+.opencode/

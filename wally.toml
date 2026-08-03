@@ -1,0 +1,13 @@
+[package]
+name = "twylla/street-cleaner-evolution"
+version = "1.0.0"
+description = "Street Cleaner Evolution"
+license = "MIT"
+authors = ["Twylla"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+
+[server-dependencies]
+ProfileService = "brittonfischer/profileservice@2.1.5"
